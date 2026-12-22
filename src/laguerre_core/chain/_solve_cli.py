@@ -1,0 +1,152 @@
+from __future__ import annotations
+import argparse
+import sys
+from dataclasses import dataclass, field
+from pathlib import Path
+
+_DIRECT_HULL_SOURCES = ("bank", "library", "spectrum", "synth")
+VIRTUAL_CORE_RADIUS_FACTOR_DEFAULT = 0.6
+
+
+@dataclass
+class SolveConfig:
+    run: Path
+    table: Path
+    out: Path
+    volume_checkpoint: Path | None = None
+    box: float = 20.0
+    film: float = 0.15
+    inflate: float = 1.1
+    obstacle_inflate: float = 1.1
+    obstacle_shape: str = "hull"
+    hull_vertices: int = 60
+    hull_placement: str = "direct"
+    hull_source: str = "spectrum"
+    library_source: str = "LS-coarse"
+    synth_library_dir: str = "data/Synthetic_Library/Voronoi_Affine_Faceted_Coarse_v3"
+    spectrum_size_bin: str = ""
+    spectrum_mode: str = "prototype"
+    spectrum_subdiv: int = 3
+    spectrum_registry: str = ""
+    spectrum_donor_level: str = "cell"
+    spectrum_donor_rotation_deg: float = 0.0
+    spectrum_psi_weight: float = 2.0
+    spectrum_hull_psi_weight: float = 2.0
+    coarse_shell_mm: float = 0.08
+    hull_n_dirs: int = 162
+    hull_exact_cert: bool = False
+    hull_restarts: int = 3
+    hull_batch: int = 4096
+    hull_max_batches: int = 200
+    hull_top_k: int = 12
+    hull_n_repair_probe: int = 8
+    hull_orient_tries: int = 1
+    box_mode: str = "bound_sphere"
+    film_field_wc: float | None = None
+    film_t_min_um: float | None = None
+    film_basis: str = "thickness"
+    film_regime: str = "ramped"
+    film_alloc: str = "flat"
+    film_alloc_n: float = 2.0
+    film_alloc_beta: float = float("nan")
+    film_alloc_t_max_um: float | None = None
+    texture_reserve_mm: float = 0.0
+    film_extra_mm: float = 0.0001
+    exclude_mesh: str = ""
+    coarse_surface_mesh: str = ""
+    coarse_wrap_mesh: str = ""
+    seed: int = 2026
+    stages: int = 12
+    stages_explicit: bool = False
+    max_stage_iter_explicit: bool = False
+    stage_power: float = 1.5
+    max_stage_iter: int = 12
+    lin: str = "cg"
+    cont_mode: str = "log_volume"
+    w0: str = "zero"
+    max_seconds: float = 0.0
+    stop_rms: float = 0.0001
+    max_rel_tol: float = 0.001
+    abs_vol_tol: float = 0.001
+    max_rel_gate: str = "new"
+    stall_patience: int = 6
+    stall_rtol: float = 1e-05
+    stall_stages: int = 2
+    dead_cell_policy: str = "explained"
+    dead_vol_mm3: float = 0.0
+    dead_residual_factor: float = 1.2
+    dead_cell_kick: float = 1024.0
+    zero_cell_gate: float | None = None
+    missing_cell_starved_ratio: float = 0.05
+    missing_cell_slack: int = 0
+    fallback_overlap_ratio: float = 0.25
+    max_stage_evals: int = 0
+    stage_eval_budget_ratio: float = 4.0
+    tess_threads: int = 0
+    retry_fastfail: bool = True
+    fastfail_factor: float = 10.0
+    reuse_fines: str = ""
+    w0_from: str = ""
+    hot_start: str = ""
+    hot_stages: int = 1
+    hot_max_iter: int = 24
+    hot_damping_min: float | None = 0.0
+    hot_damping_floor_rel: float | None = 0.1
+    hot_drop_far: bool = True
+    hot_match_tol: float = 0.02
+    resume_ckpt: str = ""
+    resume_prune: float = 0.05
+    target_override_npz: str = ""
+    restarts: int = 3
+    trace: bool = False
+    prune_ratio: float = 0.02
+    auto_prune: float = 0.05
+    prune_mode: str = "rebalance"
+    piece_rebalance: bool | None = None
+    piece_subdiv: int = 3
+    starved_repair: bool = False
+    starved_rounds: int = 3
+    w0_starved_scale: float = 0.0
+    target_from_diagram: bool = True
+    target_room: str = "diagram"
+    room_basis: str = "raise"
+    room_texture_target: str = "psi"
+    room_subdiv: int = 3
+    room_l_max: int = 24
+    room_alpha: float = 0.8
+    room_q: float = 0.2
+    room_eta_hat: bool = False
+    room_coating: str = "film"
+    room_paste_floor: str = "slack"
+    room_film_min_um: float | None = None
+    room_prune_ratio: float = 0.02
+    room_prune_mode: str = "local"
+    room_cap_ratio: float = 3.0
+    starved_swap: bool = False
+    starved_swap_rounds: int = 4
+    starved_swap_batch: int = 64
+    shell_mm: float = 0.0
+    shell_floor: bool = True
+    shell_cap_ratio: float = 1.0
+    damping_max: float = 100.0
+    damping_initial: float = 0.05
+    damping_min: float = 0.02
+    damping_growth: float = 4.0
+    damping_floor_rel: float = 0.0
+    damping_mode: str = "uniform"
+    virtual_cells: bool = False
+    place_overlap: float = 0.85
+    place_sigma: float = 1.5
+    virtual_core_radius_factor: float = VIRTUAL_CORE_RADIUS_FACTOR_DEFAULT
+    virtual_core_radius_factor_source: str = "default"
+    seed_anisotropy: str = "off"
+    seed_anisotropy_strength: float = 0.25
+    seed_anisotropy_elongation_gain: float = 1.0
+    seed_anisotropy_flatness_gain: float = 1.0
+    seed_anisotropy_profile: str = "uniform"
+    seed_anisotropy_max_shift: float = 0.1
+    seed_anisotropy_neighbors: int = 8
+    seed_anisotropy_axis: str = "z"
+    auto_params: bool = False
+    auto_params_rho: float = 0.1
+    report_extra: dict = field(default_factory=dict)

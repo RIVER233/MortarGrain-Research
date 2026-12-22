@@ -1,0 +1,46 @@
+MortarGrain Research License 1.0
+LicenseRef-MortarGrain-Academic-Only
+
+本版本为改写后的历史版本，仅供非商业学术研究。
+本许可仅适用于权利人有权按本条款授权的改写内容。既有许可及第三方权利见第 5 条。
+
+Copyright (c) 2026 Wenjian He, Kai Li, Xiang Hu, Imoleayo Oluwatoyin Fatoyinbo, Caijun Shi.
+All rights reserved except as expressly granted below.
+
+1. Scope. This is a rewritten historical edition of the mortar grain packing
+software. These terms apply only to material that the rights holders are
+entitled to license under these terms ("Covered Material").
+
+2. Limited grant. Only individuals directly authorized by the rights holders
+may use the Covered Material. They receive a nonexclusive, nontransferable,
+non-sublicensable permission to make necessary local copies, run the software,
+and modify parameters and code privately, solely for non-commercial academic
+research. Access credentials must not be shared.
+
+3. Restrictions. No commercial, product, consulting, contract development,
+production, or hosted-service use is permitted. Do not redistribute, publish,
+upload, sublicense, transfer or otherwise make the Covered Material, modified
+versions, packaged executables, or included data available to others. Additional
+collaborators must obtain separate authorization. Other uses require prior
+written permission from the rights holders.
+
+4. Research reporting. Authorized researchers may publish their own academic
+findings, figures and aggregate statistics with appropriate citation to
+MortarGrain-Research 0.2.0 and its authors. State that it is a rewritten
+historical edition and identify material changes. Do not include the Covered
+Material in publications or supplementary archives. Preserve all attribution
+and license notices.
+
+5. Separate rights. Prior grants, including the original MIT license reproduced
+in notices/Original-MIT.txt, remain effective for the material they cover.
+Third-party components retain their respective licenses in notices/. Nothing
+here restricts rights independently granted by those licenses or mandatory law.
+
+6. Termination. Permission under this license terminates on breach. Upon
+termination cease using the Covered Material and remove copies under your
+control, except where retention is required by law.
+
+7. Disclaimer. The Covered Material is provided as is, without warranties of
+any kind, including accuracy, fitness for a particular purpose, merchantability
+or noninfringement. To the maximum extent permitted by law, the rights holders
+are not liable for claims or damages arising from its use.

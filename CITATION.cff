@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite MortarGrain-Research 0.2.0 as a rewritten historical edition for non-commercial academic research only."
+title: "laguerre-core: volume-regulated Laguerre packing of irregular sand particles"
+type: software
+version: 0.2.0
+date-released: 2026-12-23
+license-url: "https://github.com/RIVER233/MortarGrain-Research/blob/main/LICENSE"
+authors:
+  - family-names: He
+    given-names: Wenjian
+  - family-names: Li
+    given-names: Kai
+  - family-names: Hu
+    given-names: Xiang
+  - family-names: Fatoyinbo
+    given-names: Imoleayo Oluwatoyin
+  - family-names: Shi
+    given-names: Caijun

@@ -1,0 +1,15 @@
+{
+  "domain_mm": 20,
+  "phi": 0.5305,
+  "sampling": "C1",
+  "seed": 2026,
+  "solve_seed": 7,
+  "water_cement_ratio": 0.42,
+  "film": {
+    "beta": 0,
+    "min_um": 20,
+    "max_um": null
+  },
+  "filler_cells": 1662,
+  "out": "runs/C1"
+}

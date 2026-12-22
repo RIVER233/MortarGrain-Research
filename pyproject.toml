@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "laguerre-core"
+version = "0.2.0"
+description = "Mortar grain packing, rewritten historical edition for non-commercial academic research only"
+requires-python = ">=3.12,<3.13"
+license = "LicenseRef-MortarGrain-Academic-Only"
+license-files = ["LICENSE", "notices/*.txt"]
+authors = [{ name = "Wenjian He" }]
+dependencies = [
+  "numpy>=1.26,<2.5", "numba>=0.60", "manifold3d>=3.3",
+  "pandas>=2.2,<3",
+  "scipy>=1.13",
+  "trimesh>=4.0",
+  "loguru>=0.7",
+  "threadpoolctl>=3.0",
+]
+
+[project.scripts]
+laguerre = "laguerre_core.research:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = true
+
+[tool.setuptools.package-data]
+laguerre_core = ["cases/*", "data/**/*"]
+"laguerre_core.geogram" = ["*.so"]
+"laguerre_core.geogram.build.lib" = ["libgeogram.so.1.10.1-rc"]
+"laguerre_core.free_domain" = ["*.so"]

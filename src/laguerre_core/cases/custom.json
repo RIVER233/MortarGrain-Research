@@ -1,0 +1,26 @@
+{
+  "domain_mm": 12,
+  "phi": 0.6,
+  "seed": 2026,
+  "solve_seed": 7,
+  "water_cement_ratio": 0.42,
+  "film": {
+    "beta": 0,
+    "min_um": 20,
+    "max_um": null
+  },
+  "filler_cells": 50,
+  "out": "runs/custom",
+  "grading": {
+    "sieve_mm": [
+      4.75,
+      2.36,
+      1.18
+    ],
+    "passing_pct": [
+      100,
+      80,
+      0
+    ]
+  }
+}
