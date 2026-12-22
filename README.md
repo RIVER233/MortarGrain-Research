@@ -1,7 +1,7 @@
 # MortarGrain-Research · 砂浆骨料堆积 0.2.0
 
 > **本版本为改写后的历史版本，仅供非商业学术研究。**
-> 仅限获授权的研究人员在本地运行、修改参数和开展对照研究。未经书面许可，请勿转发受限内容、公开镜像或用于商业项目。既有授权及第三方许可按原条款执行，详见 [LICENSE](LICENSE) 和 [许可声明](notices/)。
+> 使用本项目自有代码、文档和数据前须取得权利人书面授权。禁止商业使用。分发原版、修改版、二进制或部分内容前，须另获书面许可。获准分发时必须保留全部版权声明、[许可全文及免责声明](LICENSE)和适用的[第三方声明](notices/)。
 
 This rewritten historical edition is for non-commercial academic research only.
 

@@ -1,46 +1,79 @@
-MortarGrain Research License 1.0
+MortarGrain Research License 1.1
 LicenseRef-MortarGrain-Academic-Only
-
-本版本为改写后的历史版本，仅供非商业学术研究。
-本许可仅适用于权利人有权按本条款授权的改写内容。既有许可及第三方权利见第 5 条。
 
 Copyright (c) 2026 Wenjian He, Kai Li, Xiang Hu, Imoleayo Oluwatoyin Fatoyinbo, Caijun Shi.
 All rights reserved except as expressly granted below.
 
-1. Scope. This is a rewritten historical edition of the mortar grain packing
-software. These terms apply only to material that the rights holders are
-entitled to license under these terms ("Covered Material").
+本版本为改写后的历史版本，仅供非商业学术研究。
+本许可统一适用于本项目的全部自有代码、文档和数据。使用前须取得权利人书面
+授权，禁止商业使用。任何分发均须事先另获书面许可。获准分发源码、二进制、
+修改版或其部分内容时，必须完整保留版权声明、本许可全文、免责声明和适用的
+第三方许可声明。仅保留声明不构成分发授权。第三方组件遵循各自许可。
+以上为中文摘要，完整条款如下。
 
-2. Limited grant. Only individuals directly authorized by the rights holders
-may use the Covered Material. They receive a nonexclusive, nontransferable,
-non-sublicensable permission to make necessary local copies, run the software,
-and modify parameters and code privately, solely for non-commercial academic
-research. Access credentials must not be shared.
+1. Scope
+This rewritten historical edition is provided solely for non-commercial
+academic research. All project-owned code, documentation, data and other
+project-owned materials in this edition, in source and binary form, are
+covered by this license ("Covered Material"). Third-party components are
+governed by their own terms as described in section 6.
 
-3. Restrictions. No commercial, product, consulting, contract development,
-production, or hosted-service use is permitted. Do not redistribute, publish,
-upload, sublicense, transfer or otherwise make the Covered Material, modified
-versions, packaged executables, or included data available to others. Additional
-collaborators must obtain separate authorization. Other uses require prior
-written permission from the rights holders.
+2. Individual authorization
+Only a person who has received prior written authorization from the rights
+holders may exercise the permissions in this license. Authorization is
+personal, non-exclusive, non-transferable and non-sublicensable. Within the
+scope and duration of that authorization, the recipient may make necessary
+local copies, run the software and privately modify parameters and code solely
+for non-commercial academic research. Each collaborator must obtain separate
+authorization. Public availability alone grants no permission under this license.
 
-4. Research reporting. Authorized researchers may publish their own academic
-findings, figures and aggregate statistics with appropriate citation to
-MortarGrain-Research 0.2.0 and its authors. State that it is a rewritten
-historical edition and identify material changes. Do not include the Covered
-Material in publications or supplementary archives. Preserve all attribution
-and license notices.
+3. Restrictions
+Commercial use, commercial research and development, paid consulting,
+contract development, product integration, production deployment and provision
+as a hosted service are prohibited. Do not publish, upload, mirror, transfer,
+sell, sublicense, share or otherwise distribute any Covered Material, in
+whole or in part, including modified versions, compiled packages and embedded
+copies, except as expressly permitted by section 4. No other rights are granted.
 
-5. Separate rights. Prior grants, including the original MIT license reproduced
-in notices/Original-MIT.txt, remain effective for the material they cover.
-Third-party components retain their respective licenses in notices/. Nothing
-here restricts rights independently granted by those licenses or mandatory law.
+4. Mandatory conditions for any authorized distribution
+Distribution requires separate, prior written permission from the rights
+holders identifying the permitted material, recipients and purpose. Every
+authorized distribution, including partial copies and modified versions, must:
 
-6. Termination. Permission under this license terminates on breach. Upon
-termination cease using the Covered Material and remove copies under your
-control, except where retention is required by law.
+(a) retain all original copyright, authorship and attribution notices intact,
+    and include the full, unmodified text of this license and its disclaimer,
+    together with all applicable third-party notices and licenses;
+(b) preserve existing notices in source files and include the required texts
+    with source distributions. For binaries and packages, reproduce the same
+    texts in accompanying documentation or other materials supplied to every
+    recipient;
+(c) clearly identify modifications, their authors and dates, without implying
+    endorsement by the original authors; and
+(d) impose no terms that purport to grant broader rights in the Covered
+    Material. Recipients must obtain their own authorization under section 2.
 
-7. Disclaimer. The Covered Material is provided as is, without warranties of
-any kind, including accuracy, fitness for a particular purpose, merchantability
-or noninfringement. To the maximum extent permitted by law, the rights holders
+Compliance with these notice requirements alone does not authorize distribution.
+
+5. Research reporting
+Authorized researchers may publish their own academic findings, figures and
+aggregate statistics with attribution to MortarGrain-Research, its authors
+and the version used. Identify it as a rewritten historical edition and
+describe material changes. This permission does not extend to publishing
+Covered Material in articles, repositories or supplementary archives.
+
+6. Independent rights
+Third-party components remain subject to their respective licenses and notices
+in notices/. This license does not restrict rights independently granted under
+other applicable licenses, valid earlier grants, mandatory law or applicable
+platform terms. It grants no additional rights in third-party components.
+
+7. Termination
+Permission under this license terminates automatically upon breach. Upon
+termination cease exercising the permissions granted here and remove copies
+held under this license, except where retention is required by law.
+
+8. Disclaimer
+The Covered Material is provided as is, without warranties of any kind,
+including accuracy, fitness for a particular purpose, merchantability or
+noninfringement. To the maximum extent permitted by law, the rights holders
 are not liable for claims or damages arising from its use.
